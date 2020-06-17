@@ -25,13 +25,6 @@ depends: [
 # lwt sublibrary
   "mtime"
   "lwt" {>= "4.0.0"}
-# mirage sublibrary
-  "mirage-runtime" {>= "3.7.0"}
-  "mirage-time" {>= "2.0.0"}
-  "mirage-clock" {>= "3.0.0"}
-  "mirage-unix" {with-test & >= "3.0.0"}
-  "mirage-time-unix" {with-test & >= "2.0.0"}
-  "mirage-clock-unix" {with-test & >= "3.0.0"}
 ]
 description: """
 Mirage-crypto-rng provides a random number generator interface, and
